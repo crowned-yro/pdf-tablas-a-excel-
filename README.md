@@ -104,3 +104,7 @@ LectorPDF/
 - Las tablas extraídas se guardan como imágenes de recorte en `output/extracted_images/` para auditoría
 - Las estructuras de tablas conocidas se persisten en `output/known_structures.json`
 - El proyecto fue migrado de Windows a Linux — los paths absolutos de Windows fueron reemplazados por rutas relativas
+
+## Créditos
+
+Proyecto original de [FEVIAK](https://github.com/feviak-wq).
