@@ -1,0 +1,8 @@
+PyMuPDF
+img2table[rapidocr]
+pandas
+openpyxl
+Pillow
+rapidfuzz
+unidecode
+reportlab

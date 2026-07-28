@@ -1,0 +1,2 @@
+incia con este comando, si lo descargas debes ajustar la ruta
+python "g:\Mi unidad\LECUTA DE PDF\main.py"
